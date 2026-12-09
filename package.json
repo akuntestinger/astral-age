@@ -1,15 +1,1 @@
-{
-  "name": "astral-age",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "dependencies": {
-    "@resvg/resvg-js": "^2.6.2"
-  }
-}
+{"author":"akuntestinger","dependencies":{"@resvg/resvg-js":"^2.6.2"},"description":"Astral Age Sprint: 60s vertical 80s New Age space magic fantasy pilot, built from 8 generated stills; generate.mjs is the SVG fallback program","keywords":["astral-age","makefun"],"license":"MIT","main":"generate.mjs","name":"astral-age","scripts":{"build":"bash build.sh"},"version":"1.0.0"}
